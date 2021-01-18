@@ -15,4 +15,4 @@
 
 # Contribution
 
-To report compatibility status of your device, create an issue [here](../../issues/new)
+To report compatibility status of your device, create an issue [here](/mariotaku/moonlight-tv/issues/new)
