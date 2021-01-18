@@ -1,5 +1,5 @@
 TODO: Installation guide
 
-TODO: Table of supported devices
+## [Compatibility status](../Compatibility-List)
 
 TODO: Troubleshooting
