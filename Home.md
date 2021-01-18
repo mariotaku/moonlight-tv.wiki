@@ -1,5 +1,5 @@
-## [Installation guide](../Installation-Guide)
+## [Installation Guide](../Installation-Guide)
 
-## [List of Compatible Devices / OSes (and add yours!)](../Compatibility-List)
+## [Compatibility Status](../Compatibility-List)
 
 TODO: Troubleshooting
