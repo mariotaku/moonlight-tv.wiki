@@ -1,4 +1,4 @@
-# Table of Hardware
+# Table of Tested Devices / OSes
 
 ## webOS TV
 
@@ -12,3 +12,7 @@
 | ------------ | ------- | --------------- | ---- |
 | Debian 10    | Working | Not Implemented |      |
 | macOS 11.0.1 | Working | Not Implemented |      |
+
+# Contribution
+
+To report compatibility status of your device, create an issue [here](../../issues/new)
