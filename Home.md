@@ -1,5 +1,5 @@
-## [Installation Guide](Installation Guide)
+## [Installation Guide](Installation-Guide)
 
-## [Compatibility Status](Compatibility List)
+## [Compatibility Status](Compatibility-List)
 
 TODO: Troubleshooting
