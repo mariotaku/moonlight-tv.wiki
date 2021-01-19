@@ -11,7 +11,7 @@ To check your webOS version, follow this instruction
 | Module | webOS version | Audio   | Video   | Max Resolution | Note |
 | ------ | ------------- | ------- | ------- | -------------- | ---- |
 | SM8100 | 4.9.0-53802   | Working | Working | 4K@60fps       |      |
-| UH668V | 3.3.5         | Working | Working | 4K@60fps       | See [#13](https://github.com/mariotaku/moonlight-tv/issues/13)     |
+| UH668V | 3.3.5         | Working | Working | 4K@60fps       | See [#13](/mariotaku/moonlight-tv/issues/13)     |
 
 ## Computers
 
