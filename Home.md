@@ -1,6 +1,6 @@
 ## [Installation Guide](Installation-Guide)
 
-## [Compatibility Status](Compatibility-List)
+## [Compatibility Status](Compatibility-Status)
 
 ## [Gamepad Setup](Gamepad-Setup)
 
