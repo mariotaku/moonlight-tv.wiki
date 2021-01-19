@@ -8,11 +8,12 @@ To check your webOS version, follow this instruction
 > In LG Smart+ TV, go to Settings > Quick Settings > General > About this TV > webOS TV Version.
 
 
-| Module      | webOS version | Audio   | Video       | Max Resolution | Note                                         |
-| ----------- | ------------- | ------- | ----------- | -------------- | -------------------------------------------- |
-| 55SM8100PJB | 4.9.0-53802   | Working | Working     | 4K@60fps       | Debugged on this device                      |
-| 43UH668V-ZA | 3.3.4-4220    | Working | Working     | 4K@60fps       | See [#13](/mariotaku/moonlight-tv/issues/13) |
-| OLED55GX6LA | 5.2.0-290904  | Working | Not working | -              | See [#14](/mariotaku/moonlight-tv/issues/14) |
+| Module      | webOS version | Audio       | Video       | Max Resolution | Note                                         |
+| ----------- | ------------- | ----------- | ----------- | -------------- | -------------------------------------------- |
+| 55SM8100PJB | 4.9.0-53802   | Working     | Working     | 4K@60fps       | Development target device                    |
+| OLED55GX6LA | 5.2.0-290904  | Working     | Not working | -              | See [#14](/mariotaku/moonlight-tv/issues/14) |
+| 55SJ810V-ZA | 3.8.0-61115   | Not Working | Working     | ?              | See [#11](/mariotaku/moonlight-tv/issues/11) |
+| 43UH668V-ZA | 3.3.4-4220    | Working     | Working     | 4K@60fps       | See [#13](/mariotaku/moonlight-tv/issues/13) |
 
 ## Computers
 
