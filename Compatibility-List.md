@@ -24,4 +24,4 @@ To check your webOS version, follow this instruction
 
 # Contribution
 
-To report compatibility status of your device, create an issue [here](/mariotaku/moonlight-tv/issues/new)
+To report compatibility status of your device, create an issue [here](/mariotaku/moonlight-tv/issues/new/choose)
