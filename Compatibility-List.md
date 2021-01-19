@@ -8,19 +8,19 @@ To check your webOS version, follow this instruction
 > In LG Smart+ TV, go to Settings > Quick Settings > General > About this TV > webOS TV Version.
 
 
-| Model       | webOS version | Audio       | Video       | Max Resolution | Note                                         |
-| ----------- | ------------- | ----------- | ----------- | -------------- | -------------------------------------------- |
-| 55SM8100PJB | 4.9.0-53802   | Working     | Working     | 4K@60fps       | Development target device                    |
-| OLED55GX6LA | 5.2.0-290904  | Working     | Not working | -              | See [#14](/mariotaku/moonlight-tv/issues/14) |
-| 55SJ810V-ZA | 3.8.0-61115   | Not Working | Working     | ?              | See [#11](/mariotaku/moonlight-tv/issues/11) |
-| 43UH668V-ZA | 3.3.4-4220    | Working     | Working     | 4K@60fps       | See [#13](/mariotaku/moonlight-tv/issues/13) |
+| Model       | webOS version | Audio       | Video       | Input           | Max Resolution | Note                                         |
+| ----------- | ------------- | ----------- | ----------- | --------------- | -------------- | -------------------------------------------- |
+| 55SM8100PJB | 4.9.0-53802   | Working     | Working     | Gamepad, Remote | 4K@60fps       | Development target device                    |
+| OLED55GX6LA | 5.2.0-290904  | Working     | Not working |                 | -              | See [#14](/mariotaku/moonlight-tv/issues/14) |
+| 55SJ810V-ZA | 3.8.0-61115   | Not Working | Working     |                 | ?              | See [#11](/mariotaku/moonlight-tv/issues/11) |
+| 43UH668V-ZA | 3.3.4-4220    | Working     | Working     |                 | 4K@60fps       | See [#13](/mariotaku/moonlight-tv/issues/13) |
 
 ## Computers
 
-| OS           | Audio   | Video           | Note |
-| ------------ | ------- | --------------- | ---- |
-| Debian 10    | Working | Not Implemented |      |
-| macOS 11.0.1 | Working | Not Implemented |      |
+| OS           | Audio   | Video           | Input   | Note |
+| ------------ | ------- | --------------- | ------- | ---- |
+| Debian 10    | Working | Not Implemented | Working |      |
+| macOS 11.0.1 | Working | Not Implemented | Working |      |
 
 # Contribution
 
