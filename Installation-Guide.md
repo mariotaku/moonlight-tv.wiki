@@ -25,4 +25,4 @@ Follow [LG's documentation](http://webostv.developer.lge.com/develop/app-test). 
 
 ### Installing Moonlight on TV
 
-TODO
+Follow [Deploying a Web App](http://webostv.developer.lge.com/sdk/tools/using-webos-tv-cli/testing-web-app-cli/#Installing_Web_Application). Although the guide is for web app, it still works for Moonlight.
