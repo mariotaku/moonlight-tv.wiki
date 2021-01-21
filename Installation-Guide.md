@@ -17,11 +17,11 @@ To install, you'll need to have developer mode enabled. Enabling developer mode 
 
 ### Installing webOS TV SDK
 
-Follow [LG's documentation](http://webostv.developer.lge.com/sdk/installation/). You'll only need Minimal Installer.
+Follow [SDK Installation Guide](http://webostv.developer.lge.com/sdk/installation/). You'll only need Minimal Installer.
 
 ### Enabling Developer Mode and Connecting TV and Computer
 
-Follow [LG's documentation](http://webostv.developer.lge.com/develop/app-test). Please note you may need to repeat this step to turn developer mode back ON when it turns off automatically.
+Follow [App Testing Guide](http://webostv.developer.lge.com/develop/app-test). Please note you may need to repeat this step to turn developer mode back ON when it turns off automatically.
 
 ### Installing Moonlight on TV
 
