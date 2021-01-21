@@ -1,6 +1,6 @@
 ## webOS TV
 
-Following guides are referencing [LG's official documentation](http://webostv.developer.lge.com/develop/app-test), with some changes.
+Following guides are referencing [LG's official documentation](http://webostv.developer.lge.com/develop/app-test).
 
 Although Moonlight is a native application, Installing Moonlight on webOS TVs are the same as installing any other webOS applications. 
 To install, you'll need to have developer mode enabled. Enabling developer mode won't cause data loss, or functionality limitation. However, developer mode is not persistent, which means you may need to enable it now and then.
