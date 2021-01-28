@@ -11,6 +11,7 @@ To check your webOS version, follow this instruction
 | Model       | webOS version | Audio       | Video       | Input           | Max Resolution | Note                                         |
 | ----------- | ------------- | ----------- | ----------- | --------------- | -------------- | -------------------------------------------- |
 | 55SM8100PJB | 4.9.0-53802   | Working     | Working     | Gamepad, Remote | 4K@60fps       | Development target device                    |
+| OLED65C9PUA | 4.x?          | Working     | Working     | Gamepad, Remote | 4K@60fps       | See [#23](/mariotaku/moonlight-tv/issues/23) |
 | OLED55GX6LA | 5.2.0-290904  | Working     | Not working |                 | -              | See [#14](/mariotaku/moonlight-tv/issues/14) |
 | 55SJ810V-ZA | 3.8.0-61115   | Working     | Working     |                 | 1080p@60fps    | See [#11](/mariotaku/moonlight-tv/issues/11) |
 | OLED65B6V-Z | 3.3.5-4323    | Working     | Working     | Gamepad, Remote | 1080p@60fps    | See [#16](/mariotaku/moonlight-tv/issues/16) |
