@@ -21,10 +21,10 @@ To check your webOS version, follow this instruction
 
 ## Computers
 
-| OS           | Audio   | Video           | Input   | Note |
-| ------------ | ------- | --------------- | ------- | ---- |
-| Debian 10    | Working | Not Implemented | Working |      |
-| macOS 11.0.1 | Working | Not Implemented | Working |      |
+| OS           | Audio   | Video         | Input   | Note |
+| ------------ | ------- | ------------- | ------- | ---- |
+| Debian 10    | Working | Software Only | Working |      |
+| macOS 11.0.1 | Working | Software Only | Working |      |
 
 # Contribution
 
