@@ -4,4 +4,4 @@
 
 ## [Gamepad Setup](Gamepad-Setup)
 
-TODO: Troubleshooting
+## [Troubleshooting](Troubleshooting)
