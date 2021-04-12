@@ -16,7 +16,7 @@ If Moonlight didn't crash upon opening, go to Settings > About to find webOS ver
 | 43UH668V-ZA | 3.3.4-4220    | Working | Working     | Gamepad, Remote | 4K@30fps       | See [#13](/mariotaku/moonlight-tv/issues/13) |
 | OLED55GX6LA | 5.2.0-290904  | Working | Not working |                 | -              | See [#14](/mariotaku/moonlight-tv/issues/14) |
 | OLED65B6V-Z | 3.3.5-4323    | Working | Working     | Gamepad, Remote | 1080p@60fps    | See [#16](/mariotaku/moonlight-tv/issues/16) |
-| OLED65C9PUA | 4.x?          | Working | Working     | Gamepad, Remote | 4K@60fps       | See [#23](/mariotaku/moonlight-tv/issues/23) |
+| OLED65C9PUA | 4.9.0         | Working | Working     | Gamepad, Remote | 4K@60fps       | See [#23](/mariotaku/moonlight-tv/issues/23) |
 | OLED65E6    | 3.x?          | Working | Working     | Gamepad, Remote | 4K@60fps       | See [#24](/mariotaku/moonlight-tv/issues/24) |
 | 49UN7100PSA | 3.4           | Working | Working     | Gamepad, Remote | 1080p@60fps    | See [#31](/mariotaku/moonlight-tv/issues/31) |
 
