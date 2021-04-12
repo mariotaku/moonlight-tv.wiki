@@ -26,7 +26,8 @@ When Moonlight crashes, system will generate a crash report and store in `/tmp/f
 for webOS SDK CLI:
 
 ```
-ares-novacom -r "zcat /tmp/faultmanager/crash/*.gz"
+ares-novacom -r "ls -l /var/log/reports/librdx"
+ares-novacom -r "zcat /var/log/reports/librdx/*.gz"
 ```
 
 You can grab the output and attach in issue description.
