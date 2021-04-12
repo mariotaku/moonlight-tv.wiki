@@ -36,3 +36,9 @@ ares-shell -r "zcat /tmp/faultmanager/crash/*.gz"
 ```
 
 You can grab the output and attach in issue description.
+
+Also, you can run Moonlight from command line directly to see if there are any libraries not linked:
+
+```
+ares-novacom -r 'export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/media/developer/apps/usr/palm/applications/com.limelight.webos/lib;/media/developer/apps/usr/palm/applications/com.limelight.webos/moonlight'
+```
