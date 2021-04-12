@@ -29,16 +29,20 @@ for webOS SDK CLI:
 ares-novacom -r "zcat /tmp/faultmanager/crash/*.gz"
 ```
 
-for webOS OSE ares-cli:
-
-```
-ares-shell -r "zcat /tmp/faultmanager/crash/*.gz"
-```
-
 You can grab the output and attach in issue description.
 
 Also, you can run Moonlight from command line directly to see if there are any libraries not linked:
 
+```sh
+MOONLIGHT_OUTPUT_NOREDIR=1 \
+LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/media/developer/apps/usr/palm/applications/com.limelight.webos/lib \
+XDG_RUNTIME_DIR=/tmp/xdg \
+APPID=com.limelight.webos \
+/media/developer/apps/usr/palm/applications/com.limelight.webos/moonlight
 ```
-ares-novacom -r 'export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/media/developer/apps/usr/palm/applications/com.limelight.webos/lib;/media/developer/apps/usr/palm/applications/com.limelight.webos/moonlight'
+
+Converting to ares command would be:
+
+```
+ares-novacom -r 'MOONLIGHT_OUTPUT_NOREDIR=1 LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/media/developer/apps/usr/palm/applications/com.limelight.webos/lib XDG_RUNTIME_DIR=/tmp/xdg APPID=com.limelight.webos /media/developer/apps/usr/palm/applications/com.limelight.webos/moonlight'
 ```
