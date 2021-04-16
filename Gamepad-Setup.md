@@ -11,6 +11,6 @@ According to [LG's help page](https://www.lg.com/ca_en/support/product-help/CT32
 To use a wider variety of game controllers (wirelessly), you can use [8BitDo Wireless Adapter](https://www.8bitdo.com/wireless-usb-adapter/)<sup>[1]</sup>. Moonlight works best with XInput mode.
 
 Here're some other tested adapters:
-* Mayflash MAGIC-NS
+* [Mayflash MAGIC-NS](https://www.mayflash.com/Products/NINTENDOWiiU/MAGIC-NS.html)
 
 [1]: They should really pay me for advertisement lol
