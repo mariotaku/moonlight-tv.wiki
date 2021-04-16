@@ -3,7 +3,7 @@ However, device support is heavily depends on capability of the system.
 
 ## webOS TV
 
-If you see notification mentioning "Unknown device" while you plug the gamepad, then this it can't be connected by USB directly.
+If you see notification mentioning "Unknown device" while you plug the gamepad, then it can't be connected by USB directly.
 According to [LG's help page](https://www.lg.com/ca_en/support/product-help/CT32004645-1428565326930), following controllers are officially supported:
 
 > webOS  models : Logitec K360, Logitec K400, Logitec K750, LG Electronics MKS-1200
