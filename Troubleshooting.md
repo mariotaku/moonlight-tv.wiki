@@ -1,5 +1,20 @@
 # Troubleshooting
 
+Before reporting a bug, some quick check may help us figure out the situation better.
+
+## Issue Checklist
+
+- Is it a crash, or unable to start streaming
+  - If it's a crash, don't hesitate to [create an issue](https://github.com/mariotaku/moonlight-tv/issues/new/choose).
+- Does it happen on older versions?
+  - If old version works, this version may break something, [create an issue](https://github.com/mariotaku/moonlight-tv/issues/new/choose).
+- Does Moonlight work on this version before?
+  - If it does, there might be something wrong with your host machine.
+- Does Moonlight work with other clients, especially official versions?
+  - If they don't work either, there might be something wrong with your host machine.
+- [Have you tried turning it off and on again?](https://www.youtube.com/watch?v=t2F1rFmyQmY)
+  - GeForce Experience may have issue sometimes. Try restart `NvContainerLocalSystem` in Task Manager -> Services, or simply reboot your computer.
+
 ## webOS
 
 ### Failure to start session
