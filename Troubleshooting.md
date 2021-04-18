@@ -4,7 +4,7 @@ Before reporting a bug, some quick check may help us figure out the situation be
 
 ## Issue Checklist
 
-- Is it a crash, or unable to start streaming
+- Is it a crash, or unable to start streaming?
   - If it's a crash, don't hesitate to [create an issue](https://github.com/mariotaku/moonlight-tv/issues/new/choose).
 - Does it happen on older versions?
   - If old version works, this version may break something, [create an issue](https://github.com/mariotaku/moonlight-tv/issues/new/choose).
