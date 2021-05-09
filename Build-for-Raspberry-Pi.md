@@ -1,4 +1,6 @@
-## Checkout Sources
+## Build Moonlight
+
+Checkout sources, and run `./scripts/raspi/easy_build.sh`.
 
 ## Run Without Desktop Environment
 
