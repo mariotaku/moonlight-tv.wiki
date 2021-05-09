@@ -1,6 +1,6 @@
 ## Build Moonlight
 
-Checkout sources, and run `./scripts/raspi/easy_build.sh`.
+Checkout sources, and run `./scripts/raspi/easy_build.sh`. There will be a `deb` package available for installation.
 
 ## Run Without Desktop Environment
 
