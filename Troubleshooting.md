@@ -17,14 +17,22 @@ Before reporting a bug, some quick check may help us figure out the situation be
 
 ## webOS
 
-### Failure to start session
+### Failure to Start Session
 
 Please check that:
 
 1. Have you updated Moonlight to newest version?
 2. Are you using beta version of GeForce Experience? Sometimes beta version will break compatibility
 
-### Blank screens
+### High Frame Rate Drops on WLAN
+
+Assume you have strong reason not using LAN cable over WLAN, here are some tips still helpful:
+
+1. Use 5Ghz WLAN - Very important!
+2. Try switching to a less crowded channel
+3. (Not verified) Some channel may have restrictions (radar related), try avoiding those channels
+
+### Blank Screens
 
 Please check that:
 
