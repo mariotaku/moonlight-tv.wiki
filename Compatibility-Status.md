@@ -9,6 +9,8 @@ If Moonlight didn't crash upon opening, go to Settings > About to find webOS ver
 
 **Compatibility status for each device has been removed, as there are too many. Now left with system compatibility status**
 
+### General Compatibility Status by webOS Version
+
 | webOS version | Audio   | Video   | Note                                         |
 | ------------- | ------- | ------- | -------------------------------------------- |
 | 4.9.0         | Working | HEVC    | Development target                           |
@@ -17,6 +19,14 @@ If Moonlight didn't crash upon opening, go to Settings > About to find webOS ver
 | 3.3.4         | Working | Working | See [#13](/mariotaku/moonlight-tv/issues/13) |
 | 3.x?          | Working | Working | See [#24](/mariotaku/moonlight-tv/issues/24) |
 | 3.4           | Working | Working | See [#31](/mariotaku/moonlight-tv/issues/31) |
+
+### Device with Issues
+
+| Model       | Firmware | OS    | Audio       | Video       | Input   | Note                                         |
+| ----------- | -------- | ----- | ----------- | ----------- | ------- | -------------------------------------------- |
+| 32LK540BPSA | 05.30.11 | ?     | Working     | Not working | Working | See [#35](/mariotaku/moonlight-tv/issues/35) |
+| OLED55C7T   | 06.00.05 | 3.9.0 | Not working | Working     | Working | See[#67](/mariotaku/moonlight-tv/issues/67)  |
+| SK8100PLA   | 05.30.11 | ?     | Working     | Not working | Working | Might be similar to #35                      |
 
 ## Computers
 
