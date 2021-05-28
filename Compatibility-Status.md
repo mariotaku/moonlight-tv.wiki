@@ -22,11 +22,11 @@ If Moonlight didn't crash upon opening, go to Settings > About to find webOS ver
 
 ### Device with Issues
 
-| Model       | Firmware | OS    | Audio       | Video       | Input   | Note                                         |
-| ----------- | -------- | ----- | ----------- | ----------- | ------- | -------------------------------------------- |
-| 32LK540BPSA | 05.30.11 | ?     | Working     | Not working | Working | See [#35](/mariotaku/moonlight-tv/issues/35) |
-| OLED55C7T   | 06.00.05 | 3.9.0 | Not working | Working     | Working | See[#67](/mariotaku/moonlight-tv/issues/67)  |
-| SK8100PLA   | 05.30.11 | ?     | Working     | Not working | Working | Might be similar to #35                      |
+| Model       | Firmware | OS    | Audio       | Video       | Input   | Note                                                |
+| ----------- | -------- | ----- | ----------- | ----------- | ------- | --------------------------------------------------- |
+| 32LK540BPSA | 05.30.11 | ?     | Working     | Not working | Working | See [#35](/mariotaku/moonlight-tv/issues/35)        |
+| OLED55C7T   | 06.00.05 | 3.9.0 | Not working | Working     | Working | See [#67](/mariotaku/moonlight-tv/issues/67)        |
+| SK8100PLA   | 05.30.11 | ?     | Working     | Not working | Working | Similar to [#35](/mariotaku/moonlight-tv/issues/35) |
 
 ## Computers
 
