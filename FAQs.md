@@ -19,3 +19,9 @@ A: Currently no. Despite [many different approaches have been tried](https://git
 Q: Can I use my favorite game controller?
 
 A: Yes. However for many of them you'll need an adapter, please see [this page](https://github.com/mariotaku/moonlight-tv/wiki/Gamepad-Setup#webos-tv).
+
+---
+
+Q: Will this be available on LG Content Store?
+
+A: Short answer: No. Long answer: LG is not very positive when we reach them, they ignored my request after a few emails. But fortunately with [this desktop tool](https://github.com/webosbrew/dev-manager-desktop) installation become much easier. 
