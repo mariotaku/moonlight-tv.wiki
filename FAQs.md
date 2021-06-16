@@ -26,4 +26,4 @@ Q: Will this be available on LG Content Store?
 
 A: Short answer: No.
 
-Long answer: LG is not very positive when we reach them, they ignored my request after a few emails. But fortunately with [this desktop tool](https://github.com/webosbrew/dev-manager-desktop) installation become much easier. 
+Long answer: Moonlight-tv is not built with LG's SDK. Instead it's built with Unofficial SDK. LG is not very positive when we reach them, they ignored my request after a few emails. But fortunately with [this desktop tool](https://github.com/webosbrew/dev-manager-desktop) installation become much easier. 
