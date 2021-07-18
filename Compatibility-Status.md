@@ -15,11 +15,12 @@ If Moonlight didn't crash upon opening, go to Settings > About to find webOS ver
 | ------------- | ------- | ----------- | -------------------------------------------- |
 | 4.9.0         | Working | HEVC        | Development target                           |
 | 5.2.0         | Working | HEVC        | Former development target                    |
-| 4.3.0         | Working | Not working | See [#35](/mariotaku/moonlight-tv/issues/35)
+| 4.3.0         | Working | Not working | See [#35](/mariotaku/moonlight-tv/issues/35) |
 | 3.8.0         | Working | Working     | See [#11](/mariotaku/moonlight-tv/issues/11) |
 | 3.3.4         | Working | Working     | See [#13](/mariotaku/moonlight-tv/issues/13) |
 | 3.x?          | Working | Working     | See [#24](/mariotaku/moonlight-tv/issues/24) |
 | 3.4           | Working | Working     | See [#31](/mariotaku/moonlight-tv/issues/31) |
+| 2.2           | Working | Working     |                                              |
 
 ### Device with Issues
 
