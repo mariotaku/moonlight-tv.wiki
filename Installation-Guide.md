@@ -1,5 +1,9 @@
 ## webOS TV
 
+### [Easy installation with dev-manager-desktop](https://github.com/webosbrew/dev-manager-desktop) (recommended)
+
+### Important Notice
+
 Following guides are referencing [LG's official documentation](http://webostv.developer.lge.com/develop/app-test).
 
 Although Moonlight is a native application, Installing Moonlight on webOS TVs are the same as installing any other webOS applications. 
