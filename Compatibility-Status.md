@@ -11,6 +11,14 @@ If Moonlight didn't crash upon opening, go to Settings > About to find webOS ver
 
 ### General Compatibility Status by webOS Version
 
+|       | NDL        | SMP | NetCast Legacy | H265      | HDR |
+| ----- | ---------- | --- | -------------- | --------- | --- |
+| 2.x.x | No         | No  | Yes            | No        | No  |
+| 3.x.x | No         | Yes | Yes            | No        | No  |
+| 4.x.x | Yes        | Yes | Yes            | SMP       | SMP |
+| 5.x.x | Yes        | Yes | No             | NDL & SMP | SMP |
+| 6.x.x | **Broken** | Yes | No             | SMP       | SMP |
+
 | webOS version | Audio   | Video       | Note                                         |
 | ------------- | ------- | ----------- | -------------------------------------------- |
 | 4.9.0         | Working | HEVC        | Development target                           |
@@ -21,6 +29,7 @@ If Moonlight didn't crash upon opening, go to Settings > About to find webOS ver
 | 3.x?          | Working | Working     | See [#24](/mariotaku/moonlight-tv/issues/24) |
 | 3.4           | Working | Working     | See [#31](/mariotaku/moonlight-tv/issues/31) |
 | 2.2           | Working | Working     |                                              |
+
 
 ### Device with Issues
 
