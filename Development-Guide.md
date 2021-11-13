@@ -1,3 +1,7 @@
+## Building
+
+## Developing
+
 ### Testing i18n
 
 1. Ensure your system has desired locale. If you want to test `ja_JP.utf-8`, then you will have this locale enabled.
