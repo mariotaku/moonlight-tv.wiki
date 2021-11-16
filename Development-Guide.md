@@ -1,5 +1,19 @@
 ## Building
 
+### webOS
+
+ - Follow instructions [here](https://github.com/webosbrew/meta-lg-webos-ndk) to setup NDK
+
+#### Quick Start
+
+ - Run `scripts/webos/easy_build.sh` **without root**. You might be asked for root password once to install required tools.
+
+#### Complete Build Steps
+
+ - Create a directory e.g. `build` in project root directory, and `cd` into it.
+ - run `cmake .. -DTARGET_WEBOS=ON`
+ - run `make webos-package-moonlight` to get IPK package in `build` directory
+
 ## Developing
 
 ### Testing i18n
