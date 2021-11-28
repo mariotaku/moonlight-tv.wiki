@@ -1,7 +1,13 @@
 ## Gamepad
 
 * LB + RB + Back (Select) + Menu (Start) to open in stream overlay
-* Back (Select) + Left/Right stick to toggle virtual mouse
+
+### Virtual mouse
+
+* LB + Right stick to toggle virtual mouse
+* Left trigger as mouse left button
+* Right trigger as mouse right button
+* Pressing down Left stick and right stick as mouse wheel
 
 ## webOS Remote Controller
 
