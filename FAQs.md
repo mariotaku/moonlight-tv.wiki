@@ -10,6 +10,16 @@ A: Moonlight can decode 4K120 if your TV supports it, but your GPU may not capab
 
 ---
 
+Q: Frames are dropped frequently. How to fix that?
+
+A: There are 3 things to consider.
+
+1. Lower your bitrate. On webOS video stream over 50~60 mbps will have significant lag or simply not work, and 35-40 mbps seems to be a sweet spot for quality and performance.
+2. Watch for Wi-Fi channel. I have observed high latency if the TV is in certain channels, presumably DFS channels. Depending on where you live, trying a non-DFS channel, or use Ethernet might be a good idea.
+3. Choose a better decoder. NDL will always have better performance than SMP. Although sometimes it doesn't have H265, or HDR.
+
+---
+
 Q: Can webOS version have surround sound?
 
 A: Currently no. Despite [many different approaches have been tried](https://github.com/mariotaku/moonlight-tv/issues/49), it turns out none of them works on webOS. So there's only stereo on webOS at this moment.
