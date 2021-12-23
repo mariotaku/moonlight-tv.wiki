@@ -46,7 +46,35 @@ Please check that:
 
 When Moonlight crashes, system will generate a crash report and store in `/tmp/faultmanager/crash` automatically. You can grab the file via SFTP. Or easier method below:
 
-for webOS SDK CLI:
+#### For webOS Open Source Edition SDK
+
+If you are using [dev-manager-desktop](https://github.com/webosbrew/dev-manager-desktop), then you don't have to install LG's webOS SDL. Intead, [@webosose/ares-cli](https://www.npmjs.com/package/@webosose/ares-cli) will work better.
+
+
+```
+ares-shell "ls -l /var/log/reports/librdx"
+ares-shell "zcat /var/log/reports/librdx/*.gz"
+```
+
+You can grab the output and attach in issue description.
+
+Also, you can run Moonlight from command line directly to see if there are any libraries not linked:
+
+```sh
+MOONLIGHT_OUTPUT_NOREDIR=1 \
+LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/media/developer/apps/usr/palm/applications/com.limelight.webos/lib \
+XDG_RUNTIME_DIR=/tmp/xdg \
+APPID=com.limelight.webos \
+/media/developer/apps/usr/palm/applications/com.limelight.webos/moonlight
+```
+
+Converting to ares command would be:
+
+```
+ares-shell -r 'MOONLIGHT_OUTPUT_NOREDIR=1 LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/media/developer/apps/usr/palm/applications/com.limelight.webos/lib XDG_RUNTIME_DIR=/tmp/xdg APPID=com.limelight.webos /media/developer/apps/usr/palm/applications/com.limelight.webos/moonlight'
+```
+
+#### For LG webOS TV SDK
 
 ```
 ares-novacom -r "ls -l /var/log/reports/librdx"
