@@ -52,8 +52,8 @@ If you are using [dev-manager-desktop](https://github.com/webosbrew/dev-manager-
 
 
 ```
-ares-shell "ls -l /var/log/reports/librdx"
-ares-shell "zcat /var/log/reports/librdx/*.gz"
+ares-shell -d your-tv "ls -l /var/log/reports/librdx"
+ares-shell -d your-tv "zcat /var/log/reports/librdx/*.gz"
 ```
 
 You can grab the output and attach in issue description.
@@ -61,7 +61,6 @@ You can grab the output and attach in issue description.
 Also, you can run Moonlight from command line directly to see if there are any libraries not linked:
 
 ```sh
-MOONLIGHT_OUTPUT_NOREDIR=1 \
 LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/media/developer/apps/usr/palm/applications/com.limelight.webos/lib \
 XDG_RUNTIME_DIR=/tmp/xdg \
 APPID=com.limelight.webos \
@@ -71,14 +70,14 @@ APPID=com.limelight.webos \
 Converting to ares command would be:
 
 ```
-ares-shell -r 'MOONLIGHT_OUTPUT_NOREDIR=1 LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/media/developer/apps/usr/palm/applications/com.limelight.webos/lib XDG_RUNTIME_DIR=/tmp/xdg APPID=com.limelight.webos /media/developer/apps/usr/palm/applications/com.limelight.webos/moonlight'
+ares-shell -d your-tv -r "LD_LIBRARY_PATH=${LD_LIBRARY_PATH}:/media/developer/apps/usr/palm/applications/com.limelight.webos/lib XDG_RUNTIME_DIR=/tmp/xdg APPID=com.limelight.webos /media/developer/apps/usr/palm/applications/com.limelight.webos/moonlight"
 ```
 
 #### For LG webOS TV SDK
 
 ```
-ares-novacom -r "ls -l /var/log/reports/librdx"
-ares-novacom -r "zcat /var/log/reports/librdx/*.gz"
+ares-novacom -d your-tv -r "ls -l /var/log/reports/librdx"
+ares-novacom -d your-tv -r "zcat /var/log/reports/librdx/*.gz"
 ```
 
 You can grab the output and attach in issue description.
@@ -86,8 +85,7 @@ You can grab the output and attach in issue description.
 Also, you can run Moonlight from command line directly to see if there are any libraries not linked:
 
 ```sh
-MOONLIGHT_OUTPUT_NOREDIR=1 \
-LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/media/developer/apps/usr/palm/applications/com.limelight.webos/lib \
+LD_LIBRARY_PATH=${LD_LIBRARY_PATH}:/media/developer/apps/usr/palm/applications/com.limelight.webos/lib \
 XDG_RUNTIME_DIR=/tmp/xdg \
 APPID=com.limelight.webos \
 /media/developer/apps/usr/palm/applications/com.limelight.webos/moonlight
@@ -96,5 +94,5 @@ APPID=com.limelight.webos \
 Converting to ares command would be:
 
 ```
-ares-novacom -r 'MOONLIGHT_OUTPUT_NOREDIR=1 LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/media/developer/apps/usr/palm/applications/com.limelight.webos/lib XDG_RUNTIME_DIR=/tmp/xdg APPID=com.limelight.webos /media/developer/apps/usr/palm/applications/com.limelight.webos/moonlight'
+ares-novacom -d your-tv -r "LD_LIBRARY_PATH=${LD_LIBRARY_PATH}:/media/developer/apps/usr/palm/applications/com.limelight.webos/lib XDG_RUNTIME_DIR=/tmp/xdg APPID=com.limelight.webos /media/developer/apps/usr/palm/applications/com.limelight.webos/moonlight"
 ```
