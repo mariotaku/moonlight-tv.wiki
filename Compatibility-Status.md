@@ -11,15 +11,15 @@ If Moonlight didn't crash upon opening, go to Settings > About to find webOS ver
 
 ### General Compatibility Status by webOS Version
 
-|       | NDL                                           | SMP     | NetCast Legacy | H265      | HDR       |
-| ----- | --------------------------------------------- | ------- | -------------- | --------- | --------- |
-| 1.x.x | No                                            | No      | Yes            | No        | No        |
-| 2.x.x | No                                            | No      | Yes            | No        | No        |
-| 3.x.x | No                                            | Yes     | Yes            | No        | No        |
-| 4.3.0 | [Broken?](/mariotaku/moonlight-tv/issues/35)  | Unknown | Unknown        | Unknown   | Unknown   |
-| 4.x.x | Yes                                           | Yes     | Yes            | SMP       | SMP       |
-| 5.x.x | Yes                                           | Yes     | No             | NDL & SMP | NDL & SMP |
-| 6.x.x | Yes                                           | Yes     | No             | NDL & SMP | NDL & SMP |
+| webOS Version | NDL                                           | SMP     | NetCast Legacy | H265      | HDR       |
+| ------------- | --------------------------------------------- | ------- | -------------- | --------- | --------- |
+| 1.x.x         | No                                            | No      | Yes            | No        | No        |
+| 2.x.x         | No                                            | No      | Yes            | No        | No        |
+| 3.x.x         | No                                            | Yes     | Yes            | No        | No        |
+| 4.3.0         | [Broken?](/mariotaku/moonlight-tv/issues/35)  | Unknown | Unknown        | Unknown   | Unknown   |
+| 4.x.x         | Yes                                           | Yes     | Yes            | SMP       | SMP       |
+| 5.x.x         | Yes                                           | Yes     | No             | NDL & SMP | NDL & SMP |
+| 6.x.x         | Yes                                           | Yes     | No             | NDL & SMP | NDL & SMP |
 
 ### Device with Issues
 
