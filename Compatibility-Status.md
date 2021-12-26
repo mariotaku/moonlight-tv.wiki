@@ -11,26 +11,15 @@ If Moonlight didn't crash upon opening, go to Settings > About to find webOS ver
 
 ### General Compatibility Status by webOS Version
 
-|       | NDL                                          | SMP     | NetCast Legacy | H265      | HDR     |
-| ----- | -------------------------------------------- | ------- | -------------- | --------- | ------- |
-| 2.x.x | No                                           | No      | Yes            | No        | No      |
-| 3.x.x | No                                           | Yes     | Yes            | No        | No      |
-| 4.3.0 | [Broken](/mariotaku/moonlight-tv/issues/35)  | Unknown | Unknown        | Unknown   | Unknown |
-| 4.x.x | Yes                                          | Yes     | Yes            | SMP       | SMP     |
-| 5.x.x | Yes                                          | Yes     | No             | NDL & SMP | SMP     |
-| 6.x.x | Yes                                          | Yes     | No             | NDL & SMP | SMP     |
-
-| webOS version | Audio   | Video       | Note                                         |
-| ------------- | ------- | ----------- | -------------------------------------------- |
-| 4.9.0         | Working | HEVC        | Development target                           |
-| 5.2.0         | Working | HEVC        | Former development target                    |
-| 4.3.0         | Working | Not working | See [#35](/mariotaku/moonlight-tv/issues/35) |
-| 3.8.0         | Working | Working     | See [#11](/mariotaku/moonlight-tv/issues/11) |
-| 3.3.4         | Working | Working     | See [#13](/mariotaku/moonlight-tv/issues/13) |
-| 3.x?          | Working | Working     | See [#24](/mariotaku/moonlight-tv/issues/24) |
-| 3.4           | Working | Working     | See [#31](/mariotaku/moonlight-tv/issues/31) |
-| 2.2           | Working | Working     |                                              |
-
+|       | NDL                                           | SMP     | NetCast Legacy | H265      | HDR       |
+| ----- | --------------------------------------------- | ------- | -------------- | --------- | --------- |
+| 1.x.x | No                                            | No      | Yes            | No        | No        |
+| 2.x.x | No                                            | No      | Yes            | No        | No        |
+| 3.x.x | No                                            | Yes     | Yes            | No        | No        |
+| 4.3.0 | [Broken?](/mariotaku/moonlight-tv/issues/35)  | Unknown | Unknown        | Unknown   | Unknown   |
+| 4.x.x | Yes                                           | Yes     | Yes            | SMP       | SMP       |
+| 5.x.x | Yes                                           | Yes     | No             | NDL & SMP | NDL & SMP |
+| 6.x.x | Yes                                           | Yes     | No             | NDL & SMP | NDL & SMP |
 
 ### Device with Issues
 
@@ -46,6 +35,7 @@ If Moonlight didn't crash upon opening, go to Settings > About to find webOS ver
 | ------------ | ------- | ------------- | ------- | ---- |
 | Debian 10    | Working | Software Only | Working |      |
 | macOS 11.0.1 | Working | Software Only | Working |      |
+| Windows      | Working | Software Only | Working |      |
 
 ## Embedded Devices
 | Device         | OS       | Audio   | Video   | Input   | Note |
