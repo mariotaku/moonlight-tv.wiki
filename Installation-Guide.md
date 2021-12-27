@@ -17,7 +17,7 @@ To install, you'll need to have developer mode enabled. Enabling developer mode 
 > If you sign in to multiple TVs with one account, only the session of the latest TV that you sign in to is maintained. 
 > After Developer Mode is disabled, the apps that are installed while you were using on Developer Mode are uninstalled, and you will be taken to the log-in screen of the Developer Mode app.
 
-**Disclaimer: It's not known whether installing native applications violates any kinds of ToS, but proceed at your own risk. Never install or run any application you don't trust. Rooting your TV will void the warranty, and breaks DRM in some cases, causing apps like Netflix stop working.**
+**Disclaimer: It's not known whether installing native applications violates any kinds of ToS, but proceed at your own risk. Never install or run any application you don't trust.**
 
 ### Installing webOS TV SDK
 
