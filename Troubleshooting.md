@@ -30,7 +30,7 @@ Assume you have strong reason not using LAN cable over WLAN, here are some tips 
 
 1. Use 5Ghz WLAN - Very important!
 2. Try switching to a less crowded channel
-3. (Not verified) Some channel may have restrictions (radar related), try avoiding those channels
+3. LG's TVs has performance issues on [channels with DFS enabled](https://en.wikipedia.org/wiki/List_of_WLAN_channels#5_GHz_or_5.8_GHz_(802.11a/h/j/n/ac/ax)), avoid them if possible.
 
 ### Blank Screens
 
