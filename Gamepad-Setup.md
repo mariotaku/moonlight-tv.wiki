@@ -14,9 +14,12 @@ According to [LG's help page](https://www.lg.com/ca_en/support/product-help/CT32
 
 > webOS  models : Logitec K360, Logitec K400, Logitec K750, LG Electronics MKS-1200
 
-To use a wider variety of game controllers (wirelessly), you can use [8BitDo Wireless Adapter](https://www.8bitdo.com/wireless-usb-adapter/)<sup>[1]</sup>. Moonlight works best with XInput mode.
+To use a wider variety of game controllers (wirelessly), you can use third party USB adapters. Here is a list of tested adapters. Please note that some are not 100% compatible.
 
-Here're some other tested adapters:
-* [Mayflash MAGIC-NS](https://www.mayflash.com/Products/NINTENDOWiiU/MAGIC-NS.html)
+| Model                                                                       | Compatible         | Xbox One           | Xbox Series S/X    | DualShock 4        | DualSense          | Note                             |
+| --------------------------------------------------------------------------- | ------------------ | ------------------ | ------------------ | ------------------ | ------------------ | -------------------------------- |
+| [MAYFLASH MAGIC-S PRO 2](https://www.mayflash.com/product/46.html)          | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |                                  |
+| [8BitDo Wireless Adapter 1](https://www.8bitdo.com/wireless-usb-adapter/)   | :white_check_mark: | :white_check_mark: | :x:                | :white_check_mark: | :white_check_mark: |                                  |
+| [8BitDo Wireless Adapter 2](https://www.8bitdo.com/wireless-usb-adapter-2/) | :warning:          | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | XInput mode not working on Linux |
 
-[1]: They should really pay me for advertisement lol
+Moonlight works best with XInput mode.
