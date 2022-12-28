@@ -1,12 +1,12 @@
-## [Installation Guide](Installation-Guide)
+## [[Installation Guide]]
 
-## [Frequently Asked Questions](FAQs)
+## [[Frequently Asked Questions|FAQs]]
 
-## [Compatibility Status](Compatibility-Status)
+## [[Compatibility Status]]
 
-## [Performance Info](Performance)
+## [[Performance Info|Performance]]
 
-## [Gamepad Setup](Gamepad-Setup)
+## [[Gamepad Setup]]
 
 ## [HDR Support](HDR-Support)
 
