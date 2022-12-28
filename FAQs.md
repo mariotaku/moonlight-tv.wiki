@@ -28,7 +28,7 @@ A: Currently no. Despite [many different approaches have been tried](https://git
 
 Q: Can I use my favorite game controller?
 
-A: Yes. However for many of them you'll need an adapter, please see [this page](https://github.com/mariotaku/moonlight-tv/wiki/Gamepad-Setup#webos-tv).
+A: Yes. However for many of them you'll need an adapter, please see [[this page|Gamepad-Setup#webos-tv]].
 
 ---
 
