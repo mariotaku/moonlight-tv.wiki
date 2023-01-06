@@ -52,8 +52,7 @@ If you are using [dev-manager-desktop](https://github.com/webosbrew/dev-manager-
 
 
 ```
-ares-shell -d your-tv "ls -l /var/log/reports/librdx"
-ares-shell -d your-tv "zcat /var/log/reports/librdx/*.gz"
+ares-shell -r "zcat /var/log/reports/librdx/*.gz; echo"
 ```
 
 You can grab the output and attach in issue description.
