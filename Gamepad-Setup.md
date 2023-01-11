@@ -5,7 +5,7 @@ However, device support is heavily depends on capability of the system.
 
 ### For webOS 6.0 or above
 
-If your TV is a new model after 2020, then usually it's running webOS 6.0. You can pair with your gamepads via bluetooth directly.
+If your TV is a new model after 2020, then usually it's running webOS 6.0. You can pair with your gamepads via Bluetooth directly. However, some users reported [wrong mapping](https://github.com/mariotaku/moonlight-tv/issues/190) when they use gamepads via Bluetooth.
 
 ### For webOS 5.0 and below
 
