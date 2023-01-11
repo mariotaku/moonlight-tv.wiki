@@ -12,7 +12,7 @@ If your TV is a new model after 2020, then usually it's running webOS 6.0. You c
 If you see notification mentioning "Unknown device" while you plug the gamepad, then it can't be connected by USB directly.
 According to [LG's help page](https://www.lg.com/ca_en/support/product-help/CT32004645-1428565326930), following controllers are officially supported:
 
-> webOS  models : Logitec K360, Logitec K400, Logitec K750, LG Electronics MKS-1200
+> webOS  models : Logitec F310, Logitec F510, Logitec F710, Logitec Rumblepad 2, Logitec Cordless Rumblepad 2, Logitec Dual Action Gamepad, Microsoft Xbox 360 Controller (Wired), Sony PLAYSTATION(R)3 Controller
 
 To use a wider variety of game controllers (wirelessly), you can use third party USB adapters. Here is a list of tested adapters. Please note that some are not 100% compatible.
 
