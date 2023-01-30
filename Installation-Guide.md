@@ -2,6 +2,8 @@
 
 ### [Easy installation with dev-manager-desktop](https://github.com/webosbrew/dev-manager-desktop) (recommended)
 
+Following method is not suggested to most users.
+
 ### Important Notice
 
 Following guides are referencing [LG's official documentation](https://webostv.developer.lge.com/develop/getting-started/developer-workflow).
