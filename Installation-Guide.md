@@ -4,7 +4,7 @@
 
 ### Important Notice
 
-Following guides are referencing [LG's official documentation](http://webostv.developer.lge.com/develop/app-test).
+Following guides are referencing [LG's official documentation](https://webostv.developer.lge.com/develop/getting-started/developer-workflow).
 
 Although Moonlight is a native application, Installing Moonlight on webOS TVs are the same as installing any other webOS applications. 
 To install, you'll need to have developer mode enabled. Enabling developer mode won't cause data loss, or functionality limitation. However, developer mode is not persistent, which means you may need to enable it now and then.
@@ -21,12 +21,12 @@ To install, you'll need to have developer mode enabled. Enabling developer mode 
 
 ### Installing webOS TV SDK
 
-Follow [SDK Installation Guide](https://webostv.developer.lge.com/sdk/installation/download-installer/). You'll only need Minimal Installer.
+Follow [CLI Installation](https://webostv.developer.lge.com/develop/tools/cli-installation). Download and install the tool.
 
 ### Enabling Developer Mode and Connecting TV and Computer
 
-Follow [Using Developer Mode App](https://webostv.developer.lge.com/develop/app-test/using-devmode-app/). Please note you may need to repeat this step to turn developer mode back ON when it turns off automatically.
+Follow [App Testing with Developer Mode App](https://webostv.developer.lge.com/develop/getting-started/developer-mode-app). Please note you may need to repeat this step to turn developer mode back ON when it turns off automatically.
 
 ### Installing Moonlight on TV
 
-Follow [Deploying a Web App](https://webostv.developer.lge.com/sdk/command-line-interface/testing-web-app-cli/). Although the guide is for web app, it still works for Moonlight.
+Follow [Package, install, and launch the app on a TV device](https://webostv.developer.lge.com/develop/getting-started/build-your-first-web-app#package-install-and-launch-the-app). Although the guide is for web app, it still works for Moonlight.
