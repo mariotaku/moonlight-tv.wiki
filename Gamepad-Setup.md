@@ -18,7 +18,7 @@ To use a wider variety of game controllers (wirelessly), you can use third party
 
 | Model                                                                       | Compatible         | Xbox One           | Xbox Series S/X    | DualShock 4        | DualSense          | Note                             |
 | --------------------------------------------------------------------------- | ------------------ | ------------------ | ------------------ | ------------------ | ------------------ | -------------------------------- |
-| [MAYFLASH MAGIC-S PRO 2](https://www.mayflash.com/product/46.html)          | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |                                  |
+| [MAYFLASH MAGIC-S PRO 2](https://www.mayflash.com/product/46.html)          | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | XInput (green) mode is suggested |
 | [8BitDo Wireless Adapter 1](https://www.8bitdo.com/wireless-usb-adapter/)   | :white_check_mark: | :white_check_mark: | :x:                | :white_check_mark: | :white_check_mark: |                                  |
 | [8BitDo Wireless Adapter 2](https://www.8bitdo.com/wireless-usb-adapter-2/) | :warning:          | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | XInput mode not working on Linux |
 
