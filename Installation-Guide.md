@@ -11,10 +11,11 @@ Following guides are referencing [LG's official documentation](https://webostv.d
 Although Moonlight is a native application, Installing Moonlight on webOS TVs are the same as installing any other webOS applications. 
 To install, you'll need to have developer mode enabled. Enabling developer mode won't cause data loss, or functionality limitation. However, developer mode is not persistent, which means you may need to enable it now and then.
 
-> Developer Mode is disabled when:
-> * The TV has been rebooted ten times while the TV is not connected to a network (webOS TV v1.x and v2.0).
-> * Developer Mode has been enabled for 50 hours.
-> * The Developer Mode login session is terminated.
+> Developer Mode is disabled:
+>
+> * After the TV reboot ten times while the TV is not connected to a network.
+> * After the TV reboot when the remaining session time has run out. (999 hours now)
+> * After the TV reboot when you sign in to another TV with the same account.
 >
 > If you sign in to multiple TVs with one account, only the session of the latest TV that you sign in to is maintained. 
 > After Developer Mode is disabled, the apps that are installed while you were using on Developer Mode are uninstalled, and you will be taken to the log-in screen of the Developer Mode app.
