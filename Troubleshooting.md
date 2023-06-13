@@ -60,16 +60,17 @@ You can grab the output and attach in issue description.
 Also, you can run Moonlight from command line directly to see if there are any libraries not linked:
 
 ```sh
-LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/media/developer/apps/usr/palm/applications/com.limelight.webos/lib \
+cd /media/developer/apps/usr/palm/applications/com.limelight.webos && \
+LD_LIBRARY_PATH=$LD_LIBRARY_PATH:`pwd`/lib \
 XDG_RUNTIME_DIR=/tmp/xdg \
 APPID=com.limelight.webos \
-/media/developer/apps/usr/palm/applications/com.limelight.webos/moonlight
+./bin/moonlight
 ```
 
 Converting to ares command would be:
 
 ```
-ares-shell -d your-tv -r "LD_LIBRARY_PATH=${LD_LIBRARY_PATH}:/media/developer/apps/usr/palm/applications/com.limelight.webos/lib XDG_RUNTIME_DIR=/tmp/xdg APPID=com.limelight.webos /media/developer/apps/usr/palm/applications/com.limelight.webos/moonlight"
+ares-shell -d your-tv -r "cd /media/developer/apps/usr/palm/applications/com.limelight.webos && LD_LIBRARY_PATH=${LD_LIBRARY_PATH}:`pwd`/lib XDG_RUNTIME_DIR=/tmp/xdg APPID=com.limelight.webos ./bin/moonlight"
 ```
 
 #### For LG webOS TV SDK
@@ -87,7 +88,7 @@ Also, you can run Moonlight from command line directly to see if there are any l
 LD_LIBRARY_PATH=${LD_LIBRARY_PATH}:/media/developer/apps/usr/palm/applications/com.limelight.webos/lib \
 XDG_RUNTIME_DIR=/tmp/xdg \
 APPID=com.limelight.webos \
-/media/developer/apps/usr/palm/applications/com.limelight.webos/moonlight
+/media/developer/apps/usr/palm/applications/com.limelight.webos/bin/moonlight
 ```
 
 Converting to ares command would be:
