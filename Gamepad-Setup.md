@@ -27,7 +27,7 @@ adapters. Please note that some are not 100% compatible.
 |-----------------------------|--------------------|--------------------|--------------------|--------------------|--------------------|-----------------------|---------------------------------------------|
 | [MAYFLASH MAGIC-S PRO 2]    | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark:    | XInput (green) mode is best for Moonlight   |
 | [8BitDo Wireless Adapter 1] | :white_check_mark: | :x:                | :white_check_mark: | :white_check_mark: | :x:                | :white_check_mark:    | Doesn't support any Bluetooth LE controller |
-| [8BitDo Wireless Adapter 2] | :warning:          | :warning:          | :warning:          | :warning:          | :warning:          | :grey_question:       | XInput mode not working on Linux/webOS      |
+| [8BitDo Wireless Adapter 2] | :warning:          | :warning:          | :warning:          | :warning:          | :warning:          | :warning:             | XInput mode not working on Linux/webOS      |
 
 :white_check_mark:: Verified working
 :warning:: Not fully working
