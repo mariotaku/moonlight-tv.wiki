@@ -4,21 +4,7 @@ However, device support is heavily depends on capability of the system.
 
 ## webOS TV
 
-### For webOS 6.0 or above
-
-If your TV is a new model after 2020, then usually it's running webOS 6.0. You can pair with your gamepads via Bluetooth
-directly. However, some users reported [wrong mapping](https://github.com/mariotaku/moonlight-tv/issues/190) when they
-use gamepads via Bluetooth.
-
-### For webOS 5.0 and below
-
-If you see notification mentioning "Unknown device" while you plug the gamepad, then it can't be connected by USB
-directly.
-According to [LG's help page](https://www.lg.com/ca_en/support/product-help/CT32004645-1428565326930), following
-controllers are officially supported:
-
-> webOS models : Logitec F310, Logitec F510, Logitec F710, Logitec Rumblepad 2, Logitec Cordless Rumblepad 2, Logitec
-> Dual Action Gamepad, Microsoft Xbox 360 Controller (Wired), Sony PLAYSTATION(R)3 Controller
+### Connect Using Adapter (**Recommended**)
 
 To use a wider variety of game controllers (wirelessly), you can use third party USB adapters. Here is a list of tested
 adapters. Please note that some are not 100% compatible.
@@ -35,6 +21,32 @@ adapters. Please note that some are not 100% compatible.
 :grey_question:: Unverified
 
 Moonlight works best with XInput mode.
+
+### Connect Using USB
+
+If you see notification mentioning "Unknown device" after you connect the gamepad, then it can't be connected by USB
+directly.
+According to [LG's help page](https://www.lg.com/ca_en/support/product-help/CT32004645-1428565326930), following
+controllers are officially supported:
+
+> webOS models : Logitec F310, Logitec F510, Logitec F710, Logitec Rumblepad 2, Logitec Cordless Rumblepad 2, Logitec
+> Dual Action Gamepad, Microsoft Xbox 360 Controller (Wired), Sony PLAYSTATION(R)3 Controller
+
+### Connect Using Bluetooth (**Unrecommended**)
+
+If your TV is a new model after 2020, then usually it's running webOS 6.0. You can pair with your gamepads via Bluetooth
+directly. However, some users reported [wrong mapping](https://github.com/mariotaku/moonlight-tv/issues/190) when they
+use gamepads via Bluetooth. Some [won't work at all](https://github.com/mariotaku/moonlight-tv/issues/210).
+
+| Model            | Xbox One           | Xbox Series S/X | DualShock 4     | DualSense       | Stadia Controller | Switch Pro Controller | Note             |
+|------------------|--------------------|-----------------|-----------------|-----------------|-------------------|-----------------------|------------------|
+| LX6900 (webOS 5) | :white_check_mark: | :x:             | :grey_question: | :grey_question: | :x:               | :white_check_mark:    | Low end TV model |
+
+:white_check_mark:: Verified working
+:warning:: Not fully working
+:x:: Not compatible
+:grey_question:: Unverified
+
 
 [MAYFLASH MAGIC-S PRO 2]:https://www.mayflash.com/product/46.html
 
