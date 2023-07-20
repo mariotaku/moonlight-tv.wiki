@@ -10,6 +10,24 @@ A: Moonlight can decode 4K120 if your TV supports it, but your GPU may not capab
 
 ---
 
+## I didn't see my computer! And I cant add it manually either.
+
+Please make sure your computer and the TV are in the same network. If your network looks like following graph, then Moonlight can't find your computer by default.
+
+```mermaid
+graph TD;
+    A[Main Router]---B[Ethernet Port 1];
+    A---C[Ethernet Port 2];
+    B---E[TV];
+    C---D[Second Router];
+    subgraph Secondary Network;
+    D---F[Computer];
+    D---G[Other Devices];
+    end;
+```
+
+---
+
 ## Frames are dropped frequently. How to fix that?
 
 A: There are 3 things to consider.
