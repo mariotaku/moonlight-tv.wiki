@@ -1,12 +1,18 @@
 ## How is video latency while streaming on webOS?
 
-A: On 1080p it's usually 30ms, and 70ms on 4K. Moonlight itself doesn't take too long to submit one video frame, so this might be the best your TV could do.
+On 1080p it's usually 30ms, and 70ms on 2160p. Moonlight itself doesn't take too long to submit one video frame, so this might be the best your TV could do.
 
 ---
 
 ## Why I didn't get 4K120fps, instead there is only 70~90fps?
 
-A: Moonlight can decode 4K120 if your TV supports it, but your GPU may not capable of encoding 4K120 video at full speed. You can check decode capability by dividing 1000 with (receive time + submit time), if it's more than 120 then the problem is on your host side.
+Moonlight can decode 4K120 if your TV supports it, but your GPU may not capable of encoding 4K120 video at full speed. You can check decode capability by dividing 1000 with (receive time + submit time), if it's more than 120 then the problem is on your host side.
+
+---
+
+## Can I have higher framerate than 65mbps on webOS?
+
+No. webOS TVs can only handle 65mbps at most. In fact, you'll get performance issue over 45mbps. Sticking with default bitrate will usually give you a good balance between performance and quality.
 
 ---
 
