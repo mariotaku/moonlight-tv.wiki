@@ -34,13 +34,13 @@ controllers are officially supported:
 
 ### Connect Using Bluetooth (**Unrecommended**)
 
-If your TV is a new model after 2020, then usually it's running webOS 6.0. You can pair with your gamepads via Bluetooth
+If your TV is a new model produced after 2020, then usually it's running webOS 5.0 and above. You can pair with your gamepads via Bluetooth
 directly. However, some users reported [wrong mapping](https://github.com/mariotaku/moonlight-tv/issues/190) when they
 use gamepads via Bluetooth. Some [won't work at all](https://github.com/mariotaku/moonlight-tv/issues/210).
 
-| Model            | Xbox One           | Xbox Series S/X | DualShock 4     | DualSense       | Stadia Controller | Switch Pro Controller | Note             |
-|------------------|--------------------|-----------------|-----------------|-----------------|-------------------|-----------------------|------------------|
-| LX6900 (webOS 5) | :white_check_mark: | :x:             | :grey_question: | :grey_question: | :x:               | :white_check_mark:    | Low end TV model |
+| Model            | Xbox One           | Xbox Series S/X | DualShock 4        | DualSense       | Stadia Controller | Switch Pro Controller | Note             |
+|------------------|--------------------|-----------------|--------------------|-----------------|-------------------|-----------------------|------------------|
+| LX6900 (webOS 5) | :white_check_mark: | :x:             | :white_check_mark: | :grey_question: | :x:               | :white_check_mark:    | Low end TV model |
 
 :white_check_mark:: Verified working
 :warning:: Not fully working
