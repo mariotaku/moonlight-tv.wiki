@@ -18,9 +18,7 @@ If Moonlight didn't crash upon opening, go to Settings > About to find webOS ver
 | 3.x.x         | No                                            | Yes     | Yes            | No        | No        |
 | 4.3.0         | [Broken?](/mariotaku/moonlight-tv/issues/35)  | Unknown | Unknown        | Unknown   | Unknown   |
 | 4.x.x         | Yes                                           | Yes     | Yes            | SMP       | SMP       |
-| 5.x.x         | Yes                                           | Yes     | No             | NDL & SMP | NDL & SMP |
-| 6.x.x         | Yes                                           | Yes     | No             | NDL & SMP | NDL & SMP |
-| 7.x.x         | ?                                             | ?       | ?              | ?         | ?         |
+| 5.x.x ~       | Yes                                           | Yes     | No             | NDL & SMP | NDL & SMP |
 
 ### Device with Issues
 
