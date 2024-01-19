@@ -11,10 +11,12 @@ adapters. Please note that some are not 100% compatible.
 
 | Model                       | Xbox One           | Xbox Series S/X    | DualShock 4        | DualSense          | Stadia Controller  | Switch Pro Controller | Note                                        |
 |-----------------------------|--------------------|--------------------|--------------------|--------------------|--------------------|-----------------------|---------------------------------------------|
+| [MAYFLASH MAGIC NS 2]       | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark:    | XInput (green) mode is best for Moonlight   |
 | [MAYFLASH MAGIC-S PRO 2]    | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark:    | XInput (green) mode is best for Moonlight   |
 | [8BitDo Wireless Adapter 1] | :white_check_mark: | :x:                | :white_check_mark: | :white_check_mark: | :x:                | :white_check_mark:    | Doesn't support any Bluetooth LE controller |
 | [8BitDo Wireless Adapter 2] | :warning:          | :warning:          | :warning:          | :warning:          | :warning:          | :warning:             | XInput mode not working on Linux/webOS      |
 
+:100:: Verified working with extended support (Gyro, touchpad etc)
 :white_check_mark:: Verified working
 :warning:: Not fully working
 :x:: Not compatible
@@ -39,7 +41,7 @@ directly. However, some users reported [wrong mapping](https://github.com/mariot
 use gamepads via Bluetooth. Some [won't work at all](https://github.com/mariotaku/moonlight-tv/issues/210).
 
 | Model            | Xbox One           | Xbox Series S/X | DualShock 4        | DualSense       | Stadia Controller | Switch Pro Controller | Note             |
-|------------------|--------------------|-----------------|--------------------|-----------------|-------------------|-----------------------|------------------|
+| ---------------- | ------------------ | --------------- | ------------------ | --------------- | ----------------- | --------------------- | ---------------- |
 | LX6900 (webOS 5) | :white_check_mark: | :x:             | :white_check_mark: | :grey_question: | :x:               | :white_check_mark:    | Low end TV model |
 
 :white_check_mark:: Verified working
@@ -47,8 +49,9 @@ use gamepads via Bluetooth. Some [won't work at all](https://github.com/mariotak
 :x:: Not compatible
 :grey_question:: Unverified
 
+[MAYFLASH MAGIC NS 2]:https://www.mayflash.com/product/magic_ns_2.html
 
-[MAYFLASH MAGIC-S PRO 2]:https://www.mayflash.com/product/46.html
+[MAYFLASH MAGIC-S PRO 2]:https://www.mayflash.com/product/magic_s_pro_2.html
 
 [8BitDo Wireless Adapter 1]:https://www.8bitdo.com/wireless-usb-adapter/
 
