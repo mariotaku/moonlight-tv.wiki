@@ -46,7 +46,7 @@ A: There are 3 things to consider.
 
 ## Can webOS version have surround sound?
 
-A: Currently no. Despite [many different approaches have been tried](https://github.com/mariotaku/moonlight-tv/issues/49), it turns out none of them works on webOS. So there's only stereo on webOS at this moment.
+A: Surround sound has been supported on webOS 5+ since v1.6.16.
 
 ---
 
