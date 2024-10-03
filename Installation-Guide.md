@@ -1,6 +1,11 @@
 ## webOS TV
 
-### [Easy installation with dev-manager-desktop](https://github.com/webosbrew/dev-manager-desktop) (recommended)
+> [!TIP]
+> Moonlight is available [on webOS Homebrew Channel](https://repo.webosbrew.org/apps/com.limelight.webos/).
+>
+> You can use [dev-manager-desktop](https://github.com/webosbrew/dev-manager-desktop) (desktop app) to install Moonlight.
+
+---
 
 Following method is not suggested to most users.
 
