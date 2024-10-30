@@ -1,4 +1,4 @@
-## Crashing on webOS 24 (9.x) After Firmware Upgrade
+## Crashing on webOS 24 After Firmware Upgrade
 
 During firmware update, some configuration related to developer mode needs to be populated.
 
