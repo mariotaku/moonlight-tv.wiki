@@ -12,6 +12,7 @@
 ## webOS Remote Controller
 
 * Long press BACK or press exit button to open in stream overlay
+* Pressing Yellow button for simulating right mouse click
 
 ## Keyboard
 
