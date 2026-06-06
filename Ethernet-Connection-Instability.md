@@ -48,7 +48,12 @@ Ethernet *has* a built-in mechanism for exactly this — it's called **flow cont
 
 ### Why does Wi-Fi work but Ethernet doesn't?
 
-Wi-Fi is naturally slower and "lumpier," so the big bursts get spread out before they reach the TV. The narrow-road traffic jam never builds up. (This is also why a *faster* USB Ethernet adapter on the TV often makes things **worse**, not better — it widens the highway again right up to the bottleneck.)
+Two reasons:
+
+1. **The 100 Mbps limit is specific to the TV's *wired* port.** Over 5 GHz Wi-Fi, the TV can usually receive **much** faster than 100 Mbps — often 200–400+ Mbps. So the gigabit burst meets a far wider path (the "1-lane road" becomes 3–4 lanes) and doesn't get mass-dropped.
+2. **Wi-Fi automatically re-sends lost data.** If a few packets are lost over the air, the Wi-Fi hardware quietly resends them at the link layer. The wired switch, by contrast, drops the overflow **silently and permanently** — nothing resends it.
+
+💡 This is also why simply plugging a *faster* USB Ethernet adapter into the TV often **doesn't** fix it on its own: it widens the TV's port, but the overflow just moves upstream to the switch, which still drops bursts unless flow control is enabled (see Fix 2). Use 5 GHz Wi-Fi to confirm the diagnosis, then apply a wired fix below.
 
 ---
 
