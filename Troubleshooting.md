@@ -42,6 +42,9 @@ Please check that:
 4. Have you tried different resolutions and framerates?
 5. Does other Moonlight clients working? For example Android version
 
+> [!IMPORTANT]
+> If the black screen / **"unstable connection"** error happens over **wired Ethernet** but streaming over **Wi-Fi works fine**, you are likely hitting a network speed-mismatch issue, not a Moonlight bug. See [[Wired Ethernet Instability|Ethernet Connection Instability]] for the cause and fixes (forcing 100 Mbps Full Duplex, or enabling switch flow control).
+
 ### Crashes
 
 When Moonlight crashes, system will generate a crash report and store in `/tmp/faultmanager/crash` automatically. You can grab the file via SFTP. Or easier method below:
